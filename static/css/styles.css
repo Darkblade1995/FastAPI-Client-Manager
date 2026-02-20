@@ -1,0 +1,128 @@
+
+body {
+    background-color: #FDF6F0; 
+    color: #5C4633; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+main {  
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 2rem;
+}
+
+
+form {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.input-text {
+    border-radius: 12px;
+    border: 2px solid #CBB29C;
+    color: #553715;
+    padding: 0.5rem 1rem;
+    height: 35px;
+    font-size: 1rem;
+    outline: none;
+    width: 220px; 
+    background: #FFF8F0;
+    transition: all 0.3s ease;
+}
+
+.input-text:focus {
+    border-color: #FFB547;
+    box-shadow: 0 0 5px rgba(255, 181, 71, 0.5);
+}
+
+
+.input-submit {
+    background: linear-gradient(135deg, #FFB547, #FF8C42);
+    color: #FFF8F0;
+    border-radius: 12px;
+    border: none;
+    padding: 0 1.5rem;
+    height: 35px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.input-submit:hover {
+    background: linear-gradient(135deg, #FF8C42, #FF6B22);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(255, 139, 34, 0.5);
+}
+
+
+article {
+    border-radius: 15px;
+    background: linear-gradient(145deg, #553715, #7A4B23);
+    color: #FFF8F0;
+    min-width: 280px;
+    width: 90%;
+    max-width: 400px;
+    height: 200px;
+    box-shadow: 0 10px 20px rgba(119, 107, 93, 0.5); 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 1rem 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px rgba(119, 107, 93, 0.6);
+}
+
+
+h2 {
+    font-size: 1.8rem;
+    margin: 0;
+    text-align: center;
+}
+
+
+a {
+    text-decoration: none;
+    color: #553715;
+    font-size: 1.2rem;
+    font-weight: 700;
+    background-color: #FFF8F0;
+    border-radius: 12px;
+    padding: 0.5rem 1.2rem; 
+    display: inline-block; 
+    transition: all 0.3s ease;
+}
+
+a:hover { 
+    background-color: #FFEBCC;
+    color: #42290d;
+    transform: translateY(-2px);
+}
+
+
+@media (max-width: 500px) {
+    form {
+        flex-direction: column;
+        gap: 0.5rem;
+        width: 90%;
+    }
+    article {
+        width: 100%;
+        min-width: unset;
+    }
+}

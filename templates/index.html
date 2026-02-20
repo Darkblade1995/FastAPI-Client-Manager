@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fernando's FastAPI Formulario</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/styles.css')}}">
+</head>
+<body>
+    <main>
+      <h1>Customers</h1>
+    <form method="POST" action="/clients/add" enctype="application/x-www-form-urlencoded">
+        
+        <input 
+            type="text" 
+            class="input-text"
+            name="client_name" 
+            placeholder="Nombre" 
+            required
+        >
+             <button class="input-submit" type="submit">Send</button>
+     </form>
+<div>
+    {% for client in clients_list %}
+    <article>
+        <h2>{{ client.name }}</h2>
+        <a href="/clients/delete?client_id={{ client.id }}">Delete</a>
+    </article>
+    {% endfor %}
+</div>
+
+
+    </main>
+    <script src="{{ url_for('static', path='/js/script.js') }}"></script>
+</body>
+</html>
